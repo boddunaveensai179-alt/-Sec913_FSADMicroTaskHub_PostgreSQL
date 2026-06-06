@@ -454,7 +454,7 @@ const Landing = () => {
           <a href="#">Careers</a>
           <a href="#">Blog</a>
         </div>
-        <div className="footer-copy">© 2500030834 M.Abhiram . All rights reserved.</div>
+        <div className="footer-copy">© 2500030743 B.Naveen Sai. All rights reserved.</div>
       </footer>
 
       {isGoing && (

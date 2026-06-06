@@ -2520,7 +2520,7 @@ const Home = () => {
             <div className='home-footer'>
                 Copyright @ 2026.
                 All rights reserved by
-                M.Abhiram -2500030834
+                B.Naveen Sai -2500030743
             </div>
 
             <ProgressBar isProgress={isProgress} />
